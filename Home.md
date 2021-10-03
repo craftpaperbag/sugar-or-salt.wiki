@@ -13,10 +13,12 @@ deactivate
 ```
 pip freeze > ...
 ```
-
+```
 conda create -yn xxxxx python=3.x.x
 source activate xxxxx
 
-$ pyenv versions
-$ conda list | grep python
+$ conda list
+
+$ conda install -y -c conda-forge opencv
+```
 
